@@ -19,6 +19,14 @@ Official documentation and event hub for **Bankai Apocalypse**, a custom Counter
 
 ---
 
+## ⚔️ Clans & Clan Wars
+* **Active Clans:** **Nova**, **.exe**, **PSL (Pakistan Standard League)**, and **Legends**
+* **Clan Perks:** Official clans receive a custom **clan tag**, **1 clan title**, and exclusive **Human & Zombie clan skins**.
+* **Community Recruitment:** Outside communities are welcome to join the server and form their own official clan (just like **Legends** and **PSL** did) to compete in **Clan War** battles.
+* 👉 [View Full Clan Rosters, Leadership & Clan War Info](clans.md)
+
+---
+
 ## 🗺️ Custom Server Maps & Hall of Fame
 **Bankai Apocalypse** features original custom maps created specifically for the server. As a tribute to our community, each custom map permanently displays the names of our **top players** inside the map:
 * `zm_bankai_deko2`
