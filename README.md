@@ -1,4 +1,5 @@
-<img width="825" height="550" alt="qsdqsdsq" src="https://github.com/user-attachments/assets/5ac233f9-efee-4c98-b364-50c1ed0096ad" />
+<img width="640" height="427" alt="qsdqsdsq" src="https://github.com/user-attachments/assets/132493af-f90c-4db9-b6a8-248c33bba855" />
+
 
 
 # Bankai Apocalypse — Zombie Plague Elementals (CS 1.6)
