@@ -9,7 +9,7 @@ Official documentation and event hub for **Bankai Apocalypse**, a custom Counter
 - **Server IP:** `5.83.129.43:27015`
 - **Discord:** [Join the Bankai Apocalypse Discord](https://discord.gg/5UR4FF2aXN)
 - **Community Founded:** 8 April 2024 (`08/04/2024`)
-- **Game:** Counter-Strike 1.6 (Protocol 48)
+- **Game:** Counter-Strike 1.6
 - **Mod:** Zombie Plague Elementals (based on Zombie Plague 5.0.8 by MeRcyLeZZ)
 - **Owner & Lead Developer:** T1nN4s
 
