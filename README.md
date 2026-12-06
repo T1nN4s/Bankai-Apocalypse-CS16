@@ -1,3 +1,4 @@
+<img width="825" height="550" alt="qsdqsdsq" src="https://github.com/user-attachments/assets/5ac233f9-efee-4c98-b364-50c1ed0096ad" />
 # Bankai Apocalypse — Zombie Plague Elementals (CS 1.6)
 
 Official documentation and event hub for **Bankai Apocalypse**, a custom Counter-Strike 1.6 server running **Zombie Plague Elementals** (built upon the classic **Zombie Plague 5.0.8** base by **MeRcyLeZZ**), created and developed by **T1nN4s**.
