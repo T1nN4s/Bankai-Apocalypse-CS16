@@ -12,10 +12,27 @@ Official documentation and event hub for **Bankai Apocalypse**, a custom Counter
 
 ## 📚 Events & Tournaments
 * [🏆 Bankai Apocalypse Championship 2026 — Rules, Format & Rewards](championship-2026.md)
-* **Boss Fight Events:** Special cooperative and competitive boss encounters with custom mechanics
 * **Top 3 Seasonal Cycles:** Competitive leaderboard events that conclude and reset every **3 months** with rewards for top-performing players
 * **Clan Wars:** Competitive clan vs. clan battles with custom rulesets
 * **Seasonal Events:** Limited-time themed updates and modes for **Halloween**, **New Year**, **Ramadan**, **Summer**, and more upcoming original event concepts
+* **Boss Fight Events:** Currently limited in number and not the main development focus, with future plans to overhaul existing boss modes with fresh gameplay mechanics and eventually create custom-built boss modes and maps
+
+---
+
+## 🗺️ Custom Server Maps & Hall of Fame
+**Bankai Apocalypse** features original custom maps created specifically for the server. As a tribute to our community, each custom map permanently displays the names of our **top players** inside the map:
+* `zm_bankai_deko2`
+* `zm_boss_faisal`
+* `zm_bankai_v096`
+
+---
+
+## 🎲 Game Modes & Round Types
+The server features **17 distinct round modes** to keep gameplay varied:
+* **Classic & Mass Outbreak:** Infection, Multi-Infection, Swarm
+* **Special Single-Boss Rounds:** Nemesis, Assassin, Survivor, Sniper, Bombardier, Raptor
+* **Large-Scale & Multi-Boss Rounds:** Plague, Plague 2, Armageddon, Apocalypse, Nightmare
+* **Special Mechanics & Custom Rounds:** Tag, Gravity, and **Event** (special custom event rounds)
 
 ---
 
@@ -31,11 +48,12 @@ Every weapon series on **Bankai Apocalypse** features unique passive or triggere
 
 ## 🔥 Core Gameplay Systems & Menus
 * **4-Element Combat System:** Fire (Pyro), Frost (Cryo), Electro, and Corruption mechanics featuring directional elemental reactions and combos.
-* **VAM Menu (Boosts & Pets):** Selectable stat boosts—including **Damage**, **Gravity**, **Speed**, **Damage Reduction**, and more—where each boost option comes paired with its own unique **companion pet**.
+* **VAM Menu (Human & Zombie Boosts + Pets):**
+  * **Human Boosts:** Choose from **Damage**, **Gravity**, **Speed**, **Damage Reduction**, **Armor**, **HP Regeneration**, and more—each paired with its own unique **companion pet**.
+  * **Zombie Boosts:** Dedicated zombie upgrades including **Damage Boost**, **HP rewards on infection or dealing damage**, **Faster Attacks**, and more.
+* **Automatic Bunny Hop (Auto-Bhop):** Built to help players who cannot perform BGS or air-strafe still move and fly competitively alongside BGS players, capped at a balanced **~900 velocity** limit (restricted from standard shop purchase).
 * **Bounty System:** Players can place active bounties on target players during matches.
-* **Automatic Bunny Hop (Auto-Bhop):** Available as a special gameplay feature (restricted from standard shop purchase).
-* **Grenade Modes Control:** Switch between multiple throwing and detonation modes for grenades.
-* **Special Game Modes:** Custom rounds including Guillotine vs. Bazooka, Swarm rounds, and Boss Fights.
+* **Grenade Modes Control Menu:** Lets players enable or disable specific grenade modes—disabled modes are hidden when cycling through grenade modes in combat.
 
 ---
 
